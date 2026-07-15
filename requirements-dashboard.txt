@@ -1,0 +1,4 @@
+-r requirements.txt
+streamlit>=1.40   # st.audio_input + st.navigation
+pandas>=2.2
+plotly>=5.22

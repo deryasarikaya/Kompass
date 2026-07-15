@@ -1,0 +1,12 @@
+# Render blueprint. ffmpeg is preinstalled on Render's native Python runtime;
+# if it ever goes missing, add it via a Dockerfile or the apt-get buildpack.
+services:
+  - type: web
+    name: kompass
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn "app:create_app()" --workers 1 --threads 4 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
+      # All secrets from .env.example must be configured in the Render dashboard.

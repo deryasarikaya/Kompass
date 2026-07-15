@@ -1,0 +1,29 @@
+# Environment & secrets — never commit
+.env
+*.env
+google_credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime artifacts
+*.ogg
+*.mp3
+tmp/
+instance/
+
+# Local database — personal health data, never commit
+*.db
+*.sqlite3
